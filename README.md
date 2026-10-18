@@ -307,6 +307,14 @@ Yalnızca resmî kaynaklar:
 Düzeltme ve ekleme için issue veya pull request açabilirsiniz. Kabul edilmeyenler: belirli bir
 yazılım veya hizmetin reklamı, ücret/sözleşme bilgileri, kaynağı gösterilmemiş hukuki yorum.
 
+## Makaleler
+
+Rehberi tamamlayan, tek konuya odaklanan yazılar:
+
+- [Restoran menüsünde alerjen, içerik ve kalori bilgisi: ne zorunlu, nasıl gösterilir?](docs/menude-alerjen-icerik-ve-kalori.md)
+
+---
+
 ## Lisans
 
 MIT
