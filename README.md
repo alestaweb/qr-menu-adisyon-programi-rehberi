@@ -8,6 +8,8 @@ almadan önce "ne soracağımı biliyorum" noktasına gelmek.
 > değişir, tutarlar her yıl güncellenir. Yasal yükümlülükleri uygulamadan önce resmî
 > kaynaktan (aşağıdaki Kaynaklar bölümü) teyit edin.
 
+> Son güncelleme: 18 Ekim 2026 — menüde bileşen ve kalori zorunluluğu tarihleri eklendi.
+
 ---
 
 ## İçindekiler
@@ -162,8 +164,12 @@ netleştirmeniz gerekir. "Sonra hallederiz" denen konuların başında bu gelir.
 
 ## 6. Menüde bulunması gereken bilgiler
 
-Yeme-içme işletmelerinde ürün içeriği ve alerjen bilgisinin tüketiciye sunulmasına ilişkin
-düzenlemeler bulunur ve zaman içinde güncellenir. Kapsamı ilgili mevzuattan teyit edin.
+Toplu tüketim yerlerinde alerjen bilgisi 1 Ocak 2020'den beri zorunludur. Tarım ve Orman
+Bakanlığının etiketleme kılavuzu (revizyon 10.03.2026) bileşen ve enerji (kalori) bilgisini de
+zorunlu kıldı: ulusal zincirler için 1 Temmuz 2026, aynı ilde 3 ve üzeri şubesi olanlar için
+31 Aralık 2026, diğer işletmeler için bileşen 31 Aralık 2026, enerji 31 Aralık 2027. Bilgi
+karekodla verilecekse, karekod okutamayan misafire istendiğinde sunulacağı işletmede yazılı
+olarak belirtilmelidir. Ayrıntı: [Menüde alerjen, içerik ve kalori bilgisi](docs/menude-alerjen-icerik-ve-kalori.md).
 
 Uygulamada menüde bulunması beklenenler:
 
