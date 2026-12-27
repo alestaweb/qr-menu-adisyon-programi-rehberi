@@ -8,7 +8,7 @@ almadan önce "ne soracağımı biliyorum" noktasına gelmek.
 > değişir, tutarlar her yıl güncellenir. Yasal yükümlülükleri uygulamadan önce resmî
 > kaynaktan (aşağıdaki Kaynaklar bölümü) teyit edin.
 
-> Son güncelleme: 16 Aralık 2026 — karekod makalesi eklendi; menüde bileşen ve kalori tarihleri 18 Ekim 2026'da güncellendi.
+> Son güncelleme: 27 Aralık 2026 — internet ve elektrik kesintisi makalesi eklendi; menüde bileşen ve kalori tarihleri 18 Ekim 2026'da güncellendi.
 
 ---
 
@@ -317,6 +317,7 @@ yazılım veya hizmetin reklamı, ücret/sözleşme bilgileri, kaynağı göster
 
 Rehberi tamamlayan, tek konuya odaklanan yazılar:
 
+- [İnternet ya da elektrik kesildiğinde servis nasıl sürer? Plan ve 12 sık hata](docs/internet-ve-elektrik-kesintisinde-servis-12-hata.md)
 - [QR menü karekodu: masaya koymadan önce kontrol edilecek 12 hata](docs/qr-menu-karekodu-12-hata.md)
 - [Restoran menüsünde alerjen, içerik ve kalori bilgisi: ne zorunlu, nasıl gösterilir?](docs/menude-alerjen-icerik-ve-kalori.md)
 
