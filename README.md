@@ -8,7 +8,7 @@ almadan önce "ne soracağımı biliyorum" noktasına gelmek.
 > değişir, tutarlar her yıl güncellenir. Yasal yükümlülükleri uygulamadan önce resmî
 > kaynaktan (aşağıdaki Kaynaklar bölümü) teyit edin.
 
-> Son güncelleme: 27 Aralık 2026 — internet ve elektrik kesintisi makalesi eklendi; menüde bileşen ve kalori tarihleri 18 Ekim 2026'da güncellendi.
+> Son güncelleme: 30 Aralık 2026 — 3 ve üzeri şubeli işletmeler için 1 Ocak başlangıcı hakkında Bakanlık açıklaması menü makalesine eklendi.
 
 ---
 
