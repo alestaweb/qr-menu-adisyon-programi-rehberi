@@ -20,6 +20,8 @@ Yönetmelik "toplu tüketim yeri" kavramını kullanır: gıdanın tüketime haz
 
 Tek şubeli bir kafe için takvim şöyle özetlenebilir: alerjen bilgisi bugün zaten zorunlu, içindekiler bilgisi yıl sonuna kadar, kalori bilgisi 2027 sonuna kadar menüde olmalı.
 
+**30 Aralık 2026 notu:** Tarım ve Orman Bakanı, 29 Aralık 2026 tarihli açıklamasında menüde ürün içeriği ve kalori bilgisi kuralının aynı ilde 3 veya daha fazla şubesi bulunan işletmelerde 1 Ocak itibarıyla zorunlu olacağını söyledi ([TRT Haber](https://www.trthaber.com/haber/gundem/gidada-yeni-donem-basliyor-yaniltici-etiket-ve-ifadelere-son-968272.html)). Bu gruptaysanız menünüzü bugün kontrol edin. Diğer işletmeler için yukarıdaki tabloya bakın.
+
 ## Menüde her ürün için ne yazmalı?
 
 **1. Ürünün adı.** Ad, tüketicinin seçimini etkileyen bileşeni açıkça söylemeli. Kılavuzdaki örnek: yer fıstığıyla yapılan baklavaya yalnız "fıstıklı" yazılmaz, "yer fıstıklı" yazılır. Kebabın yanında yoğurt geliyorsa ad "yoğurtlu kebap" olur.
