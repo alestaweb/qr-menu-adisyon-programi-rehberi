@@ -18,9 +18,11 @@ Yönetmelik "toplu tüketim yeri" kavramını kullanır: gıdanın tüketime haz
 | Bileşen bilgisi | Diğer tüm işletmeler | 31 Aralık 2026 |
 | Enerji (kalori) bilgisi | Diğer tüm işletmeler | 31 Aralık 2027 |
 
-Tek şubeli bir kafe için takvim şöyle özetlenebilir: alerjen bilgisi bugün zaten zorunlu, içindekiler bilgisi yıl sonuna kadar, kalori bilgisi 2027 sonuna kadar menüde olmalı.
+Tek şubeli bir kafe için takvim şöyle özetlenebilir: alerjen bilgisi bugün zaten zorunlu, içindekiler bilgisi için tanınan süre 31 Aralık 2026 tarihinde doldu, kalori bilgisi ise en geç 31 Aralık 2027 tarihinde menüde olmalı.
 
 **30 Aralık 2026 notu:** Tarım ve Orman Bakanı, 29 Aralık 2026 tarihli açıklamasında menüde ürün içeriği ve kalori bilgisi kuralının aynı ilde 3 veya daha fazla şubesi bulunan işletmelerde 1 Ocak itibarıyla zorunlu olacağını söyledi ([TRT Haber](https://www.trthaber.com/haber/gundem/gidada-yeni-donem-basliyor-yaniltici-etiket-ve-ifadelere-son-968272.html)). Bu gruptaysanız menünüzü bugün kontrol edin. Diğer işletmeler için yukarıdaki tabloya bakın.
+
+**1 Ocak 2027 notu:** Tablodaki 31 Aralık 2026 tarihi geride kaldı. 3 ve üzeri şubeli işletmeler için içerik ve kalori bilgisi, diğer işletmeler için içerik (bileşen) bilgisi artık menüde bulunmalı. Diğer işletmelerde kalori için süre 31 Aralık 2027.
 
 ## Menüde her ürün için ne yazmalı?
 
