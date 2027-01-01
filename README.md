@@ -8,7 +8,7 @@ almadan önce "ne soracağımı biliyorum" noktasına gelmek.
 > değişir, tutarlar her yıl güncellenir. Yasal yükümlülükleri uygulamadan önce resmî
 > kaynaktan (aşağıdaki Kaynaklar bölümü) teyit edin.
 
-> Son güncelleme: 30 Aralık 2026 — 3 ve üzeri şubeli işletmeler için 1 Ocak başlangıcı hakkında Bakanlık açıklaması menü makalesine eklendi.
+> Son güncelleme: 1 Ocak 2027 — menü makalesine 31 Aralık 2026 tarihinin dolmasıyla ilgili not eklendi.
 
 ---
 
